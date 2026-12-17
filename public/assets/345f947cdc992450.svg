@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="22.8521" height="8.98985" viewBox="0 0 22.8521 8.98985" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 1437255689">
+<rect id="Rectangle 1740" x="1.49001" y="1.49367" width="21.3619" height="6.00367" rx="3.00183" fill="#4B7AFF"/>
+<g id="Ellipse 598">
+<ellipse cx="4.49493" cy="4.49493" rx="3.00125" ry="3.00125" fill="#C4FF78"/>
+<mask id="stroke0_0_155" maskUnits="userSpaceOnUse" x="-0.506328" y="-0.506328" width="10" height="10" fill="black">
+<rect fill="white" x="-0.506328" y="-0.506328" width="10" height="10"/>
+<path d="M7.49618 4.49493C7.49618 6.15247 6.15247 7.49618 4.49493 7.49618C2.83738 7.49618 1.49367 6.15247 1.49367 4.49493C1.49367 2.83738 2.83738 1.49367 4.49493 1.49367C6.15247 1.49367 7.49618 2.83738 7.49618 4.49493Z"/>
+</mask>
+<ellipse cx="4.49493" cy="4.49493" rx="3.00125" ry="3.00125" stroke-width="2.98734" stroke="#152644" mask="url(#stroke0_0_155)"/>
+</g>
+</g>
+</svg>

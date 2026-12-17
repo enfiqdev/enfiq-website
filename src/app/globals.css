@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fdfdfd;
+  --foreground: #000000;
+  --enfiq-red: #d41717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-enfiq-red: var(--enfiq-red);
+  --font-sans: var(--font-inter), "Inter", Arial, sans-serif;
+  --font-instrument: var(--font-instrument-sans), "Instrument Sans", sans-serif;
+  --font-serif: var(--font-instrument-serif), "Instrument Serif", serif;
+  --font-poppins: var(--font-poppins), "Poppins", sans-serif;
+  --font-display: var(--font-pavelt), "Pavelt", var(--font-space-grotesk), sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), "Inter", Arial, sans-serif;
+  overflow-x: clip;
+}
+
+.enfiq-grid-bg {
+  background-image: url("/assets/424cb39b6b3ce175.png");
+  background-size: 360px 142.667px;
+  background-repeat: repeat;
+}
+
+@keyframes marquee-left {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marquee-right {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.animate-marquee-left {
+  animation: marquee-left 36s linear infinite;
+  will-change: transform;
+}
+
+.animate-marquee-right {
+  animation: marquee-right 27s linear infinite;
+  will-change: transform;
+}
+
+.marquee-container:hover .animate-marquee-left,
+.marquee-container:hover .animate-marquee-right {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee-left,
+  .animate-marquee-right {
+    animation: none !important;
+  }
+}
